@@ -1,16 +1,76 @@
-# React + Vite
+Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio repository!
 
-Currently, two official plugins are available:
+This website showcases my profile, educational background, technical skills, projects, and contact information. It provides an overview of my technical knowledge, learning journey, and interests in web development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+About the Project
 
-## React Compiler
+The Personal Portfolio Website is developed using React and Vite to create a modern and user-friendly web experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The main objective of this project is to establish an online professional presence, showcase my technical abilities, and highlight the projects I have developed.
 
-## Expanding the ESLint configuration
+Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js – Frontend library for building user interfaces.
+- Vite – Frontend development and build tool.
+- JavaScript – Programming language.
+- HTML5 – Structure of web pages.
+- CSS3 – Styling and layout.
+
+Features
+
+- Home: Introduction and personal information.
+- About: Overview of my background and interests.
+- Education: Academic qualifications and educational details.
+- Skills: Technical skills and areas of expertise.
+- Projects: Showcase of my projects and development work.
+- Contact: Contact information.
+- Navigation Bar: Easy navigation between different sections.
+- Footer: Additional information and useful links.
+
+Project Structure
+
+Portfolio/
+│
+├── public/
+│
+├── src/
+│ ├── assets/
+│ ├── components/
+│ │ ├── About.jsx
+│ │ ├── Contact.jsx
+│ │ ├── Education.jsx
+│ │ ├── Footer.jsx
+│ │ ├── Home.jsx
+│ │ ├── Navbar.jsx
+│ │ ├── Projects.jsx
+│ │ └── Skills.jsx
+│ │
+│ ├── App.jsx
+│ ├── App.css
+│ ├── index.css
+│ └── main.jsx
+│
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+
+Project Objective
+
+The objective of this project is to improve my frontend development skills, gain practical experience in React, and create a professional platform to showcase my technical abilities and development projects.
+
+Live Demo Coming Soon!
+
+Developed By
+
+Mathiyarasi M
+
+Computer Science student 
+
+
+Thank you for visiting my portfolio repository!
