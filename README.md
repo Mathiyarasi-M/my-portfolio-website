@@ -31,6 +31,7 @@ Features
 
 Project Structure
 
+```text
 Portfolio/
 │
 ├── public/
@@ -59,6 +60,7 @@ Portfolio/
 ├── package-lock.json
 ├── README.md
 └── vite.config.js
+```
 
 Project Objective
 
